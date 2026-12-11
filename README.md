@@ -3,6 +3,8 @@ This project explores the relationship between screen time, sleep and mental wel
 
 ## Dataset 
 Source: [Screen Time vs. Mental Wellness Survey 2025 on Kaggle](https://www.kaggle.com/datasets/adharshinikumar/screentime-vs-mentalwellness-survey-2025)
+License: MIT
+Dataset source: Kaggle
 
 ## Methods
 - Cleaned and explored the data
